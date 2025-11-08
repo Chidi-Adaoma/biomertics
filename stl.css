@@ -1,0 +1,187 @@
+/* style_public.css - Classy Public-facing Bank Website Styles (No Slider) */
+
+/* --- Variables and Base --- */
+:root {
+    --fcmb-blue: #004d98;
+    --fcmb-gold: #c39d63; /* Sophisticated accent color */
+    --text-dark: #212529;
+    --text-light: #f4f4f4;
+    --bg-light: #f8f9fa;
+    --bg-white: #ffffff;
+    --shadow-soft: 0 6px 20px rgba(0, 0, 0, 0.08);
+    --transition: all 0.3s ease;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    background-color: var(--bg-white);
+    border-bottom: 2px solid var(--fcmb-blue);
+    padding: 10px 0;
+    box-shadow: var(--shadow-soft);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 45px;
+}
+
+.nav-links a {
+    color: var(--text-dark);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px 18px;
+    margin-left: 10px;
+    border-radius: 4px;
+    transition: var(--transition);
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background-color: var(--fcmb-blue);
+    color: var(--text-light);
+}
+.nav-links a:last-child {
+    background-color: var(--fcmb-gold);
+    color: var(--bg-white);
+    font-weight: 700;
+    margin-left: 30px;
+}
+.nav-links a:last-child:hover {
+    background-color: #a88350;
+    color: var(--bg-white);
+}
+
+/* --- Static Hero Banner --- */
+.hero-banner {
+    position: relative;
+    height: 450px; /* Reduced height for a stable look */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 77, 152, 0.7); /* FCMB Blue transparent overlay */
+}
+
+.hero-content {
+    position: relative;
+    padding: 60px;
+    margin-left: 10%;
+    color: var(--text-light);
+    max-width: 700px;
+    text-align: left;
+}
+
+.hero-content h2 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.4em;
+    font-weight: 300;
+    color: #c9c9c9;
+    margin-bottom: 25px;
+}
+.hero-content .cta-btn {
+    display: inline-block;
+    background-color: var(--fcmb-gold);
+    color: var(--bg-white);
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+.hero-content .cta-btn:hover {
+    background-color: #a88350;
+}
+
+
+/* --- Feature Cards --- */
+.features-section {
+    padding: 60px 0;
+    background-color: var(--bg-white);
+    text-align: center;
+}
+
+.features-section h2 {
+    color: var(--fcmb-blue);
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.feature-item {
+    background-color: var(--bg-light);
+    border: 1px solid #e0e0e0;
+    padding: 30px;
+    border-radius: 8px;
+    transition: var(--transition);
+    text-align: left;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 77, 152, 0.1);
+}
+
+.feature-item h4 {
+    color: var(--fcmb-blue);
+    margin: 15px 0;
+    font-size: 1.3em;
+}
+.feature-item p {
+    color: #6c757d;
+    font-size: 0.95em;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--fcmb-blue);
+    color: var(--text-light);
+    padding: 30px 0;
+    text-align: center;
+    margin-top: 50px;
+}

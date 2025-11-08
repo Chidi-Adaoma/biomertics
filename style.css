@@ -1,0 +1,177 @@
+/* style.css */
+:root {
+    --fcmb-blue: #004c8f;
+    --fcmb-yellow: #ffc72c;
+    --fcmb-gray: #f4f4f4;
+    --error-red: #d9534f;
+    --success-green: #5cb85c;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--fcmb-gray);
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    border-bottom: 3px solid var(--fcmb-yellow);
+}
+
+.header img {
+    height: 50px; /* Adjust as needed */
+}
+
+.header h1 {
+    color: var(--fcmb-blue);
+    font-size: 1.8em;
+}
+
+.branch-info {
+    text-align: right;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--fcmb-blue);
+}
+
+input[type="text"], input[type="file"], select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus, select:focus {
+    border-color: var(--fcmb-blue);
+    outline: none;
+}
+
+input[type="file"] {
+    padding: 10px;
+    background-color: var(--fcmb-gray);
+    cursor: pointer;
+}
+
+button {
+    background-color: var(--fcmb-blue);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #003666;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.message {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.success {
+    background-color: #d4edda;
+    color: var(--success-green);
+    border: 1px solid #c3e6cb;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: var(--error-red);
+    border: 1px solid #f5c6cb;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tabs a {
+    flex-grow: 1;
+    text-align: center;
+    padding: 15px 0;
+    text-decoration: none;
+    color: var(--fcmb-blue);
+    font-weight: bold;
+    border-bottom: 4px solid transparent;
+    transition: border-bottom 0.3s;
+}
+
+.tabs a:hover {
+    border-bottom: 4px solid var(--fcmb-yellow);
+}
+
+.tabs a.active {
+    border-bottom: 4px solid var(--fcmb-blue);
+    color: var(--fcmb-blue);
+}
+
+/* Biometric Simulation Section */
+.biometric-capture-area {
+    text-align: center;
+    padding: 30px;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.biometric-icon {
+    font-size: 4em;
+    color: var(--fcmb-blue);
+    margin-bottom: 10px;
+}
+
+.biometric-icon.enroll::before { content: '👆'; } /* Unicode for Fingerprint/Hand Icon */
+.biometric-icon.verify::before { content: '🔑'; } /* Unicode for Key/Access Icon */
+
+#fingerprint-preview {
+    max-width: 150px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 15px;
+}

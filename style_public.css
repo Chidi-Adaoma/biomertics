@@ -1,0 +1,140 @@
+/* style_public.css - Public-facing Bank Website Styles */
+
+/* --- Variables and Base --- */
+:root {
+    --fcmb-blue: #004d98;
+    --fcmb-yellow: #fdd835;
+    --text-dark: #333;
+    --text-light: #f4f4f4;
+    --bg-light: #ffffff;
+    --bg-dark: #004080;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --border-radius: 8px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    background-color: var(--fcmb-blue);
+    padding: 15px 0;
+    box-shadow: var(--shadow);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 40px; /* Adjust height for a professional look */
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 15px;
+    margin-left: 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background-color: var(--fcmb-yellow);
+    color: var(--fcmb-blue);
+}
+
+/* --- Hero/Slider (Main Content) --- */
+.hero-slider {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    animation: fade-in 1s ease-out;
+}
+
+@keyframes fade-in {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.slide-content {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 30px 50px;
+    border-radius: var(--border-radius);
+}
+
+.slide h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.slide p {
+    font-size: 1.2em;
+}
+
+/* --- Call to Action/Features --- */
+.features-section {
+    padding: 40px 0;
+    text-align: center;
+    background-color: var(--light-gray);
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.feature-item {
+    background-color: var(--bg-light);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.feature-item h4 {
+    color: var(--fcmb-blue);
+    margin: 15px 0;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    padding: 30px 0;
+    text-align: center;
+    margin-top: 50px;
+}
